@@ -43,9 +43,9 @@
       zoxide
       playwright-mcp
     ]
-    ++ lib.optionals stdenv.hostPlatform.isDarwin [
-      container
-    ]
+    # ++ lib.optionals stdenv.hostPlatform.isDarwin [
+    #   container
+    # ]
     ++ lib.optionals stdenv.hostPlatform.isLinux [
       bubblewrap
     ];
