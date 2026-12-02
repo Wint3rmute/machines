@@ -14,6 +14,7 @@
       fd
       ffmpeg
       fzf
+      gh
       imagemagick
       jq
       just
