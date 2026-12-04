@@ -38,6 +38,7 @@
       tree
       typescript-language-server
       typst
+      unrar
       uv
       yt-dlp
       zoxide
