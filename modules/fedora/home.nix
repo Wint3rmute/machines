@@ -5,6 +5,8 @@
     ../shared/nushell.nix
   ];
 
+  nixpkgs.config.allowUnfree = true;
+
   home = {
     username = "wint3rmute";
     homeDirectory = "/home/wint3rmute";
