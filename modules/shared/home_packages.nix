@@ -41,6 +41,7 @@
       unrar
       uv
       yt-dlp
+      zellij
       zoxide
       playwright-mcp
     ]
