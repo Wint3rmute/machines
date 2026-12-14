@@ -13,6 +13,7 @@
       fastfetch
       fd
       ffmpeg
+      flyctl
       fzf
       gh
       imagemagick
