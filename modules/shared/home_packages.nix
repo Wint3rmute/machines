@@ -28,6 +28,7 @@
       nixfmt-tree
       nmap
       nodejs
+      mediainfo
       pre-commit
       ripgrep
       sd
