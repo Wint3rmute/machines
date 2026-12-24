@@ -3,7 +3,7 @@
 
   home.packages = with pkgs; [
     (btop.override {
-      rocmSupport = true;
+      rocmSupport = stdenv.hostPlatform.isLinux;
     })
   ];
 }
