@@ -10,6 +10,7 @@
         ../shared/home_packages.nix
         ../shared/helix.nix
         ../shared/git.nix
+        ../shared/btop.nix
         ./nushell.nix
       ];
       home.homeDirectory = "/Users/wint3rmute";

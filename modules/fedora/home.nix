@@ -2,6 +2,7 @@
   imports = [
     ../shared/home_packages.nix
     ../shared/helix.nix
+    ../shared/btop.nix
     ../shared/nushell.nix
   ];
 
