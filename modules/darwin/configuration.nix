@@ -46,17 +46,19 @@
     "flakes"
   ];
 
-  # The platform the configuration will be used on.
-  nixpkgs.hostPlatform = "aarch64-darwin";
+  nixpkgs = {
+    # The platform the configuration will be used on.
+    hostPlatform = "aarch64-darwin";
 
-  # flyctl's Darwin tests invoke sandbox-exec, which Nix's build sandbox forbids.
-  nixpkgs.overlays = [
-    (_: prev: {
-      flyctl = prev.flyctl.overrideAttrs (_: {
-        doCheck = false;
-      });
-    })
-  ];
+    config.allowUnfree = true;
+    # flyctl's Darwin tests invoke sandbox-exec, which Nix's build sandbox forbids.
 
-  nixpkgs.config.allowUnfree = true;
+    overlays = [
+      (_: prev: {
+        flyctl = prev.flyctl.overrideAttrs (_: {
+          doCheck = false;
+        });
+      })
+    ];
+  };
 }
