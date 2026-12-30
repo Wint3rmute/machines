@@ -23,6 +23,7 @@ _: {
       "gimp"
       "godot" # Not making any games right now
       "keepassxc"
+      "ladybird"
       "nextcloud"
       "obsidian"
       "orion"
